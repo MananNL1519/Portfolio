@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Manan Lavangare | Portfolio</title>
+  <meta name="description" content="Portfolio of Manan Lavangare, First-Year B.Tech CSE student at Indira University, featuring the IndieIU student portal mini-project." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="brand" aria-label="Go to top">
+        <img src="assets/favicon.png" alt="" width="32" height="30" />
+        <span>Manan Lavangare</span>
+      </a>
+
+      <ul id="nav-menu" class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch to light theme">
+          <span aria-hidden="true">☾</span>
+        </button>
+        <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HOME ===== -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="hero-kicker">First-Year B.Tech CSE &middot; Semester I &middot; Indira University</p>
+          <h1>Hi, I'm Manan Lavangare.</h1>
+          <p class="hero-lead">
+            I am a tech passionate person with hobbies in sports. This page presents my
+            first-year mini-project, <strong>IndieIU</strong>, a student-run portal for first-years.
+          </p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#projects">See my project</a>
+            <a class="btn btn-ghost" href="#contact">Contact me</a>
+          </div>
+        </div>
+
+        <figure class="photo-frame">
+          <!-- To change your photo: replace assets/profile.jpg with another image of the same name -->
+          <img src="assets/profile.jpg" alt="Portrait of Manan Lavangare" width="800" height="896" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section">
+      <div class="container narrow">
+        <h2>About Me</h2>
+        <p>
+          I am <strong>Manan Lavangare</strong>, a First-Year B.Tech CSE student in Semester I
+          at Indira University. I am a tech passionate person with hobbies in sports.
+        </p>
+        <dl class="facts">
+          <div><dt>Name</dt><dd>Manan Lavangare</dd></div>
+          <div><dt>Course</dt><dd>B.Tech CSE, First Year</dd></div>
+          <div><dt>Semester</dt><dd>Semester I</dd></div>
+          <div><dt>University</dt><dd>Indira University</dd></div>
+          <div><dt>Interests</dt><dd>Technology and sports</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2>Skills</h2>
+        <p class="section-intro">Technical skills I am building during my first year.</p>
+        <ul class="skill-list">
+          <li class="skill">
+            <h3>C Programming</h3>
+            <p>Learning to write programs in C.</p>
+          </li>
+          <li class="skill">
+            <h3>Generative AI</h3>
+            <p>Learning to work with generative AI tools.</p>
+          </li>
+          <li class="skill">
+            <h3>Digital Productivity Tools</h3>
+            <p>Using digital tools to work more productively.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+
+        <article class="project-head">
+          <img class="project-logo" src="assets/logo.png" alt="IndieIU logo: a blue arrow-shaped mark with a star above the name IndieIU" width="500" height="440" />
+          <div>
+            <h3>IndieIU: Unofficial Student Portal</h3>
+            <p class="project-sub">Assigned mini-project: <strong>Personalized Task Management to increase the Productivity</strong></p>
+            <p>
+              My app will highlight the priorities a student should give attention to on a daily
+              basis, which will help me to focus on my learning.
+            </p>
+            <p>
+              IndieIU is the topic I chose for this mini-project. It is a student-run, unofficial
+              web portal for Indira University first-year students, and is not officially affiliated
+              with Indira University.
+            </p>
+          </div>
+        </article>
+
+        <h3 class="sub-heading">Modules planned in the project</h3>
+        <p class="section-intro">As shown on my project poster and system workflow.</p>
+        <ul class="module-groups">
+          <li>
+            <h4>Core modules</h4>
+            <ul>
+              <li>Attendance Tracker (75% required)</li>
+              <li>Task Planner &amp; Deadlines</li>
+              <li>PYQs &amp; Notes</li>
+              <li>Exam Schedules &amp; Results</li>
+            </ul>
+          </li>
+          <li>
+            <h4>Campus life</h4>
+            <ul>
+              <li>Faculty Directory</li>
+              <li>Nearby PGs &amp; Hostels</li>
+              <li>Food Outlets</li>
+              <li>LMS Links</li>
+            </ul>
+          </li>
+          <li>
+            <h4>Safety</h4>
+            <ul>
+              <li>One-Tap Emergency Contacts</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h3 class="sub-heading">Project gallery</h3>
+        <div class="gallery">
+          <figure class="gallery-poster">
+            <a href="assets/poster.jpg" target="_blank" rel="noopener">
+              <img src="assets/poster.jpg" alt="IndieIU project poster showing the dashboard, mobile view and feature list" width="1200" height="1600" loading="lazy" />
+            </a>
+            <figcaption>Project poster (tap to open full size)</figcaption>
+          </figure>
+          <figure class="gallery-workflow">
+            <a href="assets/workflow.jpg" target="_blank" rel="noopener">
+              <img src="assets/workflow.jpg" alt="IndieIU system workflow in four stages: entry, core modules, campus life and safety" width="1200" height="1600" loading="lazy" />
+            </a>
+            <figcaption>System workflow (tap to open full size)</figcaption>
+          </figure>
+        </div>
+
+        <h3 class="sub-heading">Project video</h3>
+        <figure class="video-box">
+          <video controls preload="metadata" poster="assets/video-poster.jpg">
+            <source src="assets/demo.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+          <figcaption>Project video (about 10 seconds)</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== CERTIFICATIONS ===== -->
+    <section id="certifications" class="section section-alt">
+      <div class="container narrow">
+        <h2>Certifications</h2>
+        <div class="empty-state">
+          <p><strong>No certifications added yet.</strong></p>
+          <p>
+            I will list a certification here once I have earned one.
+          </p>
+        </div>
+        <!--
+          When you earn a certificate, copy this block and replace the text:
+          <div class="cert">
+            <h3>Certificate name</h3>
+            <p>Issued by: ____ &middot; Year: ____</p>
+          </div>
+        -->
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div>
+          <h2>Contact</h2>
+          <p>Find me online:</p>
+          <ul class="link-list">
+            <li><a href="https://github.com/MananNL1519" target="_blank" rel="noopener">GitHub: MananNL1519</a></li>
+            <li><a href="https://www.linkedin.com/in/manan-lavangare-56b1a543b/" target="_blank" rel="noopener">LinkedIn: Manan Lavangare</a></li>
+          </ul>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <p class="demo-banner" role="note">
+            <strong>Demonstration only.</strong> This form does not send or store anything yet.
+            It will work once database connectivity is added.
+          </p>
+
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required />
+          <p class="error" id="name-error" aria-live="polite"></p>
+
+          <label for="email">Your email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required />
+          <p class="error" id="email-error" aria-live="polite"></p>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <p class="error" id="message-error" aria-live="polite"></p>
+
+          <button class="btn btn-primary" type="submit">Try the demo form</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Manan Lavangare. Built with HTML, CSS and JavaScript.</p>
+      <p>IndieIU is a student-run project and is not officially affiliated with Indira University.</p>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top" hidden>↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
